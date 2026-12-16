@@ -65,7 +65,7 @@ Then open `http://localhost:8000`. This command is optional; Python is not other
 3. Select a local folder and clone.
 4. Locate `README.md` and `index.html` in the local repository.
 
-**CLI equivalent:** `git clone https://github.com/YOUR-ORG/git-github-training-lab.git`
+**CLI equivalent:** `git clone https://github.com/amber-manry-cadmus/git-github-training-lab.git`
 
 **Success check:** The files are visible locally, and Git recognizes the repository.
 
