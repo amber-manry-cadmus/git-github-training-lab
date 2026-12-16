@@ -1,0 +1,6 @@
+[
+  { "id": 1, "title": "Create GitHub repository", "completed": true, "owner": "Trainer" },
+  { "id": 2, "title": "Clone repository locally", "completed": false, "owner": "Team" },
+  { "id": 3, "title": "Create feature branch", "completed": false, "owner": "Team" },
+  { "id": 4, "title": "Submit first pull request", "completed": false, "owner": "Team" }
+]
